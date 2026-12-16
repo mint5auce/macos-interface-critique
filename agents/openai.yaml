@@ -1,0 +1,4 @@
+interface:
+  display_name: "macOS Interface Critique"
+  short_description: "Review Mac interfaces for clarity and expert efficiency"
+  default_prompt: "Use $macos-interface-critique to review this Mac interface, rank the most useful improvements and explain what to preserve."
